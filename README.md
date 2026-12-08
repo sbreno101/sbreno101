@@ -23,7 +23,7 @@
       <h3>Antecit</h3>
       SaaS em produção para escritórios de advocacia. Monitora as publicações do DJEN/CNJ e avisa quando surge um novo processo contra um cliente do escritório.
       <br><br>
-      <sub>React · Vite · TanStack Query</sub><br>
+      <sub>Laravel · React · Vite</sub><br>
       <a href="https://antecit.com.br">antecit.com.br ↗</a>
     </td>
   </tr>
