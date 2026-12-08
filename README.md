@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/breno-da-silva-2834a02b8/"><img src="https://img.shields.io/badge/LinkedIn-0b1533?style=for-the-badge" /></a>
-  <a href="https://wa.me/5583993660535"><img src="https://img.shields.io/badge/WhatsApp-0b1533?style=for-the-badge" /></a>
-  <a href="mailto:sbreno101@gmail.com"><img src="https://img.shields.io/badge/E--mail-0b1533?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/breno-da-silva-2834a02b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzem03IDBoMy44djEuN2guMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIxaC00di01LjZjMC0xLjMzLS4wMy0zLjA1LTEuODYtMy4wNS0xLjg2IDAtMi4xNCAxLjQ1LTIuMTQgMi45NVYyMWgtNHoiLz48L3N2Zz4%3D" /></a>
+  <a href="https://wa.me/5583993660535"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="mailto:sbreno101@gmail.com"><img src="https://img.shields.io/badge/E--mail-2563EB?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <br>
