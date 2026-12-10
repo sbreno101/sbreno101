@@ -15,35 +15,49 @@
 
 ## Projetos em destaque
 
-### [Antecit](https://antecit.com.br)
-
-<a href="https://antecit.com.br"><img src="assets/antecit.jpg" width="100%" alt="Tela inicial do Antecit"></a>
-
-SaaS em produção para escritórios de advocacia. Monitora as publicações do DJEN/CNJ e avisa quando surge um novo processo contra um cliente do escritório.
-
-<sub>Laravel · React · Vite</sub><br>
-[antecit.com.br ↗](https://antecit.com.br)
-
-### [Rubens Sousa Advocacia](https://www.rubenssousa.com.br)
-
-<a href="https://www.rubenssousa.com.br"><img src="assets/rubenssousa.jpg" width="100%" alt="Site Rubens Sousa Advocacia"></a>
-
-Site de captação de clientes para um advogado trabalhista.
-
-<sub>React · Vite · Swiper · Tag Manager</sub><br>
-[rubenssousa.com.br ↗](https://www.rubenssousa.com.br)
-
-### Experiências 3D no navegador
-
-<p>
-  <a href="https://neon-city-six.vercel.app"><img src="assets/neon-city.jpg" width="32%" alt="Neon City"></a>
-  <a href="https://horizonte-nine-rho.vercel.app"><img src="assets/horizonte.jpg" width="32%" alt="Horizonte"></a>
-  <a href="https://vertice-zeta-one.vercel.app"><img src="assets/vertice.jpg" width="32%" alt="Vértice"></a>
-</p>
-
-- **[Neon City](https://neon-city-six.vercel.app)** · cidade cyberpunk gerada por código e renderizada em tempo real.<br><sub>React Three Fiber · TypeScript · GLSL · <a href="https://github.com/sbreno101/neon-city">código</a></sub>
-- **[Horizonte](https://horizonte-nine-rho.vercel.app)** · narrativa visual sobre estrelas e buracos negros, contada pela rolagem.<br><sub>Three.js · WebGL 2 · GLSL · <a href="https://github.com/sbreno101/horizonte">código</a></sub>
-- **[Vértice](https://vertice-zeta-one.vercel.app)** · site para gestor de tráfego pago, com abertura em 3D que se monta na rolagem.<br><sub>Three.js · JavaScript · WebGL · <a href="https://github.com/sbreno101/vertice">código</a></sub>
+<table>
+  <tr>
+    <td colspan="2">
+      <a href="https://antecit.com.br"><img src="assets/antecit.jpg" width="100%" alt="Antecit"></a>
+      <h3><a href="https://antecit.com.br">Antecit</a></h3>
+      SaaS em produção que avisa escritórios de advocacia sobre novos processos no DJEN/CNJ.<br><br>
+      <b>Laravel · React · Vite</b><br>
+      <a href="https://antecit.com.br">antecit.com.br ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.rubenssousa.com.br"><img src="assets/rubenssousa.jpg" width="100%" alt="Rubens Sousa"></a>
+      <h3><a href="https://www.rubenssousa.com.br">Rubens Sousa</a></h3>
+      Site de captação de clientes para advogado.<br><br>
+      <b>React · Vite</b><br>
+      <a href="https://www.rubenssousa.com.br">Ver site ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://neon-city-six.vercel.app"><img src="assets/neon-city.jpg" width="100%" alt="Neon City"></a>
+      <h3><a href="https://neon-city-six.vercel.app">Neon City</a></h3>
+      Cidade 3D gerada por código.<br><br>
+      <b>React Three Fiber</b><br>
+      <a href="https://neon-city-six.vercel.app">Ver ↗</a> · <a href="https://github.com/sbreno101/neon-city">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vertice-zeta-one.vercel.app"><img src="assets/vertice.jpg" width="100%" alt="Vértice"></a>
+      <h3><a href="https://vertice-zeta-one.vercel.app">Vértice</a></h3>
+      Site com abertura 3D na rolagem.<br><br>
+      <b>Three.js</b><br>
+      <a href="https://vertice-zeta-one.vercel.app">Ver ↗</a> · <a href="https://github.com/sbreno101/vertice">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://horizonte-nine-rho.vercel.app"><img src="assets/horizonte.jpg" width="100%" alt="Horizonte"></a>
+      <h3><a href="https://horizonte-nine-rho.vercel.app">Horizonte</a></h3>
+      Narrativa 3D sobre o espaço.<br><br>
+      <b>Three.js · GLSL</b><br>
+      <a href="https://horizonte-nine-rho.vercel.app">Ver ↗</a> · <a href="https://github.com/sbreno101/horizonte">Código</a>
+    </td>
+  </tr>
+</table>
 
 ## O que eu faço
 
